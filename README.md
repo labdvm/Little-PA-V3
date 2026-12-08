@@ -1,5 +1,5 @@
 # Little-PA-V3
-Same as Little PA with few corrections and improvements
+
 # Changes to this V3.2:
 - Changed TX bandpass filter with lowpass filter.
 - Changed the BSS84 mosfet with DMP1045U for better Rds(on) on the 3.3V
