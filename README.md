@@ -1,14 +1,14 @@
 # Little-PA-V3
 Same as Little PA with few corrections and improvements
-# Changes to this version:
-- Added more bigger vias for better ventilation.
-- Added 6dB attenuator between SX1255 and TQP3M9036 PA chip for better linear amplification.
-- Re-routed power supply trace for the PA power supply.
+# Changes to this V3.2:
+- Changed TX bandpass filter with lowpass filter.
+- Added power Off/On control for TQP3M9036 PA chip.
+- PA led relocated.
 - Changed some components value's in the BOM file.
 
-- SAW Bandpass filters:
-- RX, TA0665A (https://www.aliexpress.com/item/1005011831789075.html?pdp_ext_f=%7B%22sku_id%22%3A%2212000056730460079%22%7D&sourceType=1&spm=a2g0o.wish-manage-home.0.0)
-- TX, TA2490A (https://www.aliexpress.com/item/1005011831747244.html?pdp_ext_f=%7B%22sku_id%22%3A%2212000056722939672%22%7D&sourceType=1&spm=a2g0o.wish-manage-home.0.0)
+- Filters:
+- RX, TA0655A (https://www.aliexpress.com/item/1005011831789075.html?pdp_ext_f=%7B%22sku_id%22%3A%2212000056730460079%22%7D&sourceType=1&spm=a2g0o.wish-manage-home.0.0)
+- TX, LFCN-490
 
  # Z32IT
 
