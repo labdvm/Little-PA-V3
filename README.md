@@ -2,6 +2,7 @@
 Same as Little PA with few corrections and improvements
 # Changes to this V3.2:
 - Changed TX bandpass filter with lowpass filter.
+- Changed the BSS84 mosfet with DMP1045U for better Rds(on) for 3.3V
 - Added power Off/On control for TQP3M9036 PA chip.
 - PA led relocated.
 - Changed some components value's in the BOM file.
